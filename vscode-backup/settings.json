@@ -126,4 +126,6 @@
   "dateTime.use24HourClock": false,
   "prettier.proseWrap": "always",
   "prettier.prettierPath": "100",
+  "markdown-checkboxes.label": true,
+  "markdown-checkboxes.labelAfter": true,
 }

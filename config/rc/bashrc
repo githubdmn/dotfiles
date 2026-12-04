@@ -183,6 +183,7 @@ export PATH=$PATH:$HOME/sqlite
 # keep your module cache / installs under ~/go
 #export GOPATH=$HOME/go
 #export PATH=$PATH:$GOPATH/bin
+export PATH=$PATH:/usr/local/go/bin
 
 
 # export PATH="${PATH}:${HOME}/gradle/bin/"
@@ -229,3 +230,4 @@ fi
 alias aider-deepseek="aider --architect --model deepseek/deepseek-chat --editor-model deepseek/deepseek-chat --no-show-model-warnings"
 
 alias aider-architect="aider --architect --model deepseek/deepseek-chat --editor-model anthropic/claude-haiku-5-5 --no-show-model-warnings"
+. "$HOME/.cargo/env"
